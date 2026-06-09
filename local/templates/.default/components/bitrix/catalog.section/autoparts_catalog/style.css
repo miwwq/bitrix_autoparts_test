@@ -1,0 +1,312 @@
+.ap-shell {
+    width: min(1180px, calc(100% - 32px));
+    margin: 0 auto;
+}
+
+.ap-hero {
+    padding: 44px 0 18px;
+    background: #f3f6f9;
+}
+
+.ap-hero .ap-shell {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+}
+
+.ap-filterbar {
+    padding: 0 0 10px;
+    background: #f3f6f9;
+}
+
+.ap-kicker {
+    margin: 0 0 10px;
+    color: #0f766e;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.ap-hero h1 {
+    margin: 0 0 12px;
+    font-size: 42px;
+    line-height: 1.12;
+    color: #1b1f24;
+}
+
+.ap-hero p {
+    max-width: 620px;
+    margin: 0;
+    color: #546170;
+    font-size: 17px;
+}
+
+.ap-filter {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 18px;
+    background: #ffffff;
+    border: 1px solid #d8e1e8;
+    border-radius: 8px;
+    box-shadow: 0 10px 28px rgba(31, 47, 70, .08);
+}
+
+.ap-field-brand {
+    width: 100%;
+}
+
+.ap-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin: 0;
+    color: #4a5563;
+    font-size: 13px;
+    font-weight: 700;
+    min-width: 0;
+}
+
+.ap-filter select,
+.ap-filter input[type="number"] {
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 42px;
+    border: 1px solid #cbd5df;
+    border-radius: 6px;
+    padding: 0 11px;
+    color: #1b1f24;
+    background: #fff;
+}
+
+.ap-price-row {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.ap-price-row .ap-field {
+    flex: 1 1 220px;
+}
+
+.ap-filter-bottom {
+    display: flex;
+    gap: 12px;
+    align-items: end;
+    flex-wrap: wrap;
+}
+
+.ap-field-stock {
+    flex: 1 1 220px;
+}
+
+.ap-check {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    min-height: 42px;
+}
+
+.ap-check input {
+    width: 18px;
+    height: 18px;
+    flex: 0 0 auto;
+}
+
+.ap-filter-submit {
+    flex: 0 0 180px;
+    min-width: 180px;
+    min-height: 42px;
+    border: 0;
+    border-radius: 6px;
+    background: #0f766e;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.ap-catalog {
+    padding: 22px 0 56px;
+}
+
+.ap-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.ap-toolbar h2 {
+    margin: 0;
+    color: #1b1f24;
+    font-size: 28px;
+}
+
+#autoparts-status {
+    color: #657282;
+}
+
+#autoparts-results.is-loading {
+    opacity: .55;
+    pointer-events: none;
+}
+
+.ap-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.ap-card {
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid #dfe7ee;
+    border-radius: 8px;
+}
+
+.ap-card-image {
+    display: block;
+    aspect-ratio: 4 / 3;
+    background: #eef3f6;
+}
+
+.ap-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.ap-card-body {
+    display: grid;
+    gap: 10px;
+    padding: 16px;
+}
+
+.ap-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #53606d;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.ap-brand img {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.ap-card h3 {
+    min-height: 48px;
+    margin: 0;
+    font-size: 18px;
+    line-height: 1.3;
+}
+
+.ap-card h3 a {
+    color: #1b1f24;
+    text-decoration: none;
+}
+
+.ap-article {
+    margin: 0;
+    color: #687586;
+    font-size: 14px;
+}
+
+.ap-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding-top: 6px;
+}
+
+.ap-card-footer strong {
+    color: #0b5f59;
+    font-size: 20px;
+}
+
+.ap-card-footer span {
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.is-available {
+    color: #16723b;
+}
+
+.is-empty {
+    color: #a33a32;
+}
+
+.ap-empty {
+    padding: 34px;
+    border: 1px solid #dfe7ee;
+    border-radius: 8px;
+    color: #546170;
+    background: #fff;
+    text-align: center;
+}
+
+@media (max-width: 900px) {
+    .ap-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 620px) {
+    .ap-shell {
+        width: min(100% - 22px, 1180px);
+    }
+
+    .ap-hero {
+        padding-top: 30px;
+    }
+
+    .ap-hero h1 {
+        font-size: 30px;
+    }
+
+    .ap-filter {
+        gap: 10px;
+        padding: 14px;
+    }
+
+    .ap-field {
+        gap: 4px;
+    }
+
+    .ap-price-row,
+    .ap-filter-bottom {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .ap-price-row .ap-field,
+    .ap-field-stock {
+        flex: 0 1 auto;
+    }
+
+    .ap-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ap-filter-submit {
+        width: 100%;
+        min-width: 0;
+        flex: 0 1 auto;
+    }
+
+    .ap-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .ap-card h3 {
+        min-height: 0;
+    }
+}
